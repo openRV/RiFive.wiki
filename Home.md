@@ -10,4 +10,4 @@ and we are going to build a compiler and operating systen upon it
 
 and if you are intrested in it, please refer to the [how to contribute](https://github.com)
 
-== you are wellcomed to make a pull request or issue here!! ==
+**you are wellcomed to make a pull request or issue here!!**
